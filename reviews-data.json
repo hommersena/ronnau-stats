@@ -1,8 +1,13 @@
 {
   "rating": 5,
-  "count": 491,
+  "count": 492,
   "updated": "2026-11-28",
   "destaques": [
+    {
+      "nome": "Sandra P.",
+      "texto": "Bom dia ontem foi a primeira vez que estive na loja fui bem atendida com vários produtos amei as coisas que comprei até pra quem não gostava de relógios comprei um as vezes bom fazer mudanças.",
+      "data": "2026-11-28"
+    },
     {
       "nome": "Luiz M.",
       "texto": "Tive um ótimo atendimento e grande auxilio na escolha do meu óculos! Só tenho a recomendar!",
@@ -57,11 +62,6 @@
       "nome": "Cássia G.",
       "texto": "Excelente atendimento com produtos de ótima qualidade. Foi uma boa experiência ao adquirir produtos na loja.",
       "data": "2026-10-17"
-    },
-    {
-      "nome": "Thiago L.",
-      "texto": "Desde a primeira compra que fiz, o atendimento foi excepcional, com muito zelo, simpatia e muito carisma por parte do vendedor Murilo. Um excelente vendedor e um grande amigo de longa data. Um excelente trabalho da equipe Ronnau! Continuem assim q irei fazer mais compras em sua loja!",
-      "data": "2026-10-09"
     }
   ]
 }
