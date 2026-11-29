@@ -1,8 +1,13 @@
 {
   "rating": 5,
-  "count": 492,
-  "updated": "2026-11-28",
+  "count": 493,
+  "updated": "2026-11-29",
   "destaques": [
+    {
+      "nome": "Geneci G.",
+      "texto": "Boa tarde segunda vez que vou lá muito bom comprar joias relógio óculos de sol fomos bem atendida pela Camila .",
+      "data": "2026-11-28"
+    },
     {
       "nome": "Sandra P.",
       "texto": "Bom dia ontem foi a primeira vez que estive na loja fui bem atendida com vários produtos amei as coisas que comprei até pra quem não gostava de relógios comprei um as vezes bom fazer mudanças.",
@@ -57,11 +62,6 @@
       "nome": "Leila B.",
       "texto": "Comprei lentes para óculos de grau e de sol. Quem me atendeu foi a Cláudia, conhecida de anos 😊",
       "data": "2026-10-22"
-    },
-    {
-      "nome": "Cássia G.",
-      "texto": "Excelente atendimento com produtos de ótima qualidade. Foi uma boa experiência ao adquirir produtos na loja.",
-      "data": "2026-10-17"
     }
   ]
 }
