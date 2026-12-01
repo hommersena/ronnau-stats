@@ -1,8 +1,13 @@
 {
   "rating": 5,
-  "count": 498,
-  "updated": "2026-11-30",
+  "count": 500,
+  "updated": "2026-12-01",
   "destaques": [
+    {
+      "nome": "Anderson M.",
+      "texto": "Uma loja muito top, com um ótimo atendimento e muito boa qualidade nas suas jóias.",
+      "data": "2026-12-01"
+    },
     {
       "nome": "Geneci G.",
       "texto": "Boa tarde segunda vez que vou lá muito bom comprar joias relógio óculos de sol fomos bem atendida pela Camila .",
@@ -57,11 +62,6 @@
       "nome": "Zimmer",
       "texto": "Atendimento excelente, o ambiente passa uma segurança de você saber que está comprando algo de qualidade, o vendedor Murilo fez um ótimo atendimento me dando opções e até mesmo dicas, nota 10",
       "data": "2026-11-10"
-    },
-    {
-      "nome": "Leila B.",
-      "texto": "Comprei lentes para óculos de grau e de sol. Quem me atendeu foi a Cláudia, conhecida de anos 😊",
-      "data": "2026-10-22"
     }
   ]
 }
