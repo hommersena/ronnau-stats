@@ -1,8 +1,13 @@
 {
   "rating": 5,
-  "count": 508,
-  "updated": "2026-12-13",
+  "count": 511,
+  "updated": "2026-12-14",
   "destaques": [
+    {
+      "nome": "Mana S.",
+      "texto": "Atendimento especial , produtos lindos e marcas de muita qualidade !!! Amei tudo !!!",
+      "data": "2026-12-13"
+    },
     {
       "nome": "Anderson M.",
       "texto": "Uma loja muito top, com um ótimo atendimento e muito boa qualidade nas suas jóias.",
@@ -57,11 +62,6 @@
       "nome": "Vera F.",
       "texto": "Sempre foi maravilhosa!! Do atendimento a qualidade dos produtos. É a minha ótica de anos. Confio e recomendo!",
       "data": "2026-11-12"
-    },
-    {
-      "nome": "Zimmer",
-      "texto": "Atendimento excelente, o ambiente passa uma segurança de você saber que está comprando algo de qualidade, o vendedor Murilo fez um ótimo atendimento me dando opções e até mesmo dicas, nota 10",
-      "data": "2026-11-10"
     }
   ]
 }
