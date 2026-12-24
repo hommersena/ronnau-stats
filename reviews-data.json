@@ -1,8 +1,13 @@
 {
   "rating": 5,
-  "count": 518,
+  "count": 519,
   "updated": "2026-12-24",
   "destaques": [
+    {
+      "nome": "Sara F.",
+      "texto": "Fiz meus óculos para perto e longe. Fiquei muito satisfeita com o atendimento, sempre muito atenciosos e pacientes.",
+      "data": "2026-12-24"
+    },
     {
       "nome": "Josiane G.",
       "texto": "O atendimento da Cláudia é impecável! Ela é sensível, maravilhosa! O preço foi excelente também, assim como o produto adquirido (óculos de sol infantil).",
@@ -57,11 +62,6 @@
       "nome": "Denise P.",
       "texto": "Sempre fomos bem atendidos, bem recepcionados, sempre resolveram algum problema, e os produtos são de ótima qualidade. O que eu mais gosto: não fazem distinção das pessoas, isso é perfeito.",
       "data": "2026-11-15"
-    },
-    {
-      "nome": "Luciano M.",
-      "texto": "Sempre muito bem atendido. Tanto na venda como no pós venda. Recomendamos.",
-      "data": "2026-11-14"
     }
   ]
 }
